@@ -73,11 +73,7 @@ public class InputDemo {
             System.out.println("Decimal entered: " + value);
             System.out.println("Word entered: " + word);
 
-            //OverAllflow:
-//            User types data on Keyboard in terminal and press enter
-//            --> Standard Input Stream sends data to Standard Input Stream
-//            --> Scanner reads the input stream  and converts them into specific data types
-//            --> Data is stored in the Java variable.;
+
 
 
         }
